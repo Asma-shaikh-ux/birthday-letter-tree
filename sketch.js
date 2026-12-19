@@ -1,6 +1,7 @@
 
 let letters = [];
 let foliage = [];
+let gardenFlowers = [];
 let confetti = [];
 
 let openedLetter = -1;
@@ -9,7 +10,7 @@ let letterScroll = 0;
 let treeX, treeY, treeScale;
 
 // ========================================
-// THE EIGHT LETTERS
+// EIGHT BIRTHDAY LETTERS
 // ========================================
 
 const messages = [
@@ -17,149 +18,173 @@ const messages = [
     title: "A Little Late, A Lot of Love",
     text: `Dear Ali <3,
 
-Well, look at that. Your birthday has come and gone, and here I am, arriving fashionably late. I suppose some things simply refuse to follow a schedule.
+Well, look at that. Your birthday has come and gone, and here I am, arriving a little late. But I suppose a sincere wish is still worth sending, even if it misses the actual date.
 
-But a birthday wish doesn't become any less sincere just because it arrives a little after the occasion. So, happy belated birthday!
+So, happy belated birthday!
 
-I hope this new chapter brings you happiness, good health, unexpected adventures, plenty of reasons to laugh, and opportunities that take you closer to everything you want.
+I hope this year brings you happiness, good health, exciting opportunities, unexpected adventures, and plenty of reasons to laugh. I hope you get to experience things that make you feel fulfilled, discover things that genuinely interest you, and accomplish everything you've been quietly working towards.
 
-May there be more good days than difficult ones, more wonderful discoveries than disappointments, and enough memorable moments to make this year one worth looking back on.
+May there be more good days than difficult ones, more moments worth remembering than forgetting, and people around you who appreciate you for exactly who you are.
 
-After all, you deserve a rather lovely year ahead. ♡`
+You deserve a lovely year ahead. And I genuinely hope it turns out to be one. ♡`
   },
 
   {
-    title: "The Person Behind the Archive",
-    text: `I suppose you might be wondering why someone would spend this much time putting together a little archive.
+    title: "The Little Things That Make You You",
+    text: `I think one of the nicest things about getting to know someone is gradually discovering the person beyond the first impression.
 
-Well, I wanted to make something you might genuinely enjoy. Something with familiar references, little details, a few mysteries, and perhaps one or two questionable creative decisions.
+Your curiosity, your particular sense of humour, your opinions, and the way you approach things are all little parts of what make you who you are.
 
-I paid attention to the things you've mentioned along the way, the interests you've shared, and the little details that make your conversations distinctly yours.
-
-I think there's something rather nice about remembering the small things people casually mention. Sometimes, those details tell you much more about someone than an entire introduction ever could.
-
-Besides, an ordinary birthday message felt a little too ordinary for the occasion.`
-  },
-
-  {
-    title: "An Interesting Person",
-    text: `One thing I've come to appreciate is how interesting it is getting to know someone beyond the obvious.
-
-Your curiosity, your particular sense of humour, your opinions, and the way you approach things are all little parts of what makes you you.
-
-I genuinely admire people who have their own way of looking at the world. People who can be curious about something, have an opinion about everything, and somehow turn even the most random subject into an unexpectedly interesting discussion.
+I genuinely admire people who have their own way of looking at the world. People who are curious, who have interests of their own, who aren't afraid to have opinions, and who can somehow make even the most random subject interesting.
 
 And I think you have quite a bit of that about you.
 
-There's something refreshing about discovering how another person thinks, what catches their attention, and the little peculiarities that make them different from everyone else.
+There's something refreshing about the way you can be interested in something, share a thought, or look at a situation from an angle I might not have considered.
 
-I hope you never lose those things. They're rather nice to have around. ♡`
+I hope you never lose that curiosity or the individuality that comes with it. They're qualities worth holding on to.
+
+And, for what it's worth, they're things I've come to appreciate about you. ♡`
   },
 
   {
-    title: "Ordinary Days, Unordinary Conversations",
-    text: `Somewhere along the way, our conversations became a rather enjoyable part of my routine.
+    title: "A Mind of Your Own",
+    text: `There's something rather admirable about people who are comfortable being themselves.
 
-The random discussions, unexpected jokes, shared interests, and occasionally questionable tangents have a way of making ordinary days a little less ordinary.
+The way they think, the things they enjoy, their sense of humour, their interests, and even their little peculiarities.
 
-It's funny how you can start talking about one thing and somehow end up somewhere completely different. And somehow, those are often the conversations worth remembering.
+I like that you have your own interests and perspectives. I like hearing about the things that catch your attention, the things you're passionate about, and even the things you have very strong opinions about.
 
-I find myself genuinely enjoying hearing your thoughts, discovering another little thing about you, or simply seeing what completely unexpected topic comes up next.
+It's interesting discovering how someone else's mind works. What they notice, what makes them laugh, what they find fascinating, and how they see the world.
 
-I suppose not every memorable moment has to be particularly extraordinary. Sometimes, it's just a conversation that leaves you smiling a little longer than you expected.
+I don't think people always realise how much their little habits and ways of thinking contribute to their personality.
 
-And those are rather lovely moments to have.`
+But I notice those things, and I think they're lovely.
+
+So, keep being unapologetically yourself. The world could use more people who don't feel the need to be a copy of everyone else. ♡`
+  },
+
+  {
+    title: "Conversations I Look Forward To",
+    text: `Somewhere along the way, talking to you became something I genuinely look forward to.
+
+It's funny how a conversation can begin with one subject and somehow end up somewhere completely unrelated.
+
+The random discussions, unexpected jokes, shared interests, and occasionally questionable tangents have a way of making ordinary days a little more enjoyable.
+
+I enjoy hearing your thoughts, learning about the things you like, and discovering another little detail about how you see things.
+
+Sometimes it's not even about what we're talking about. It's simply the ease of having a conversation, being able to laugh about something ridiculous, or finding ourselves discussing something neither of us initially intended to bring up.
+
+I think those little interactions can mean more than people realise.
+
+And I hope there are plenty more of them.
+
+Because, honestly, some conversations are just nice to have. And yours happen to be among them. ♡`
   },
 
   {
     title: "A Little Something About the Moon",
-    text: `Speaking of things that are lovely in their own way, there's a particular line from one of my favourite dramas that I think is rather beautiful:
+    text: `There's a particular line from one of my favourite dramas that I've always found rather beautiful:
 
 "I like the moon, but the moon doesn't know."
 
-I've always found something strangely comforting about that thought.
+I've always liked the thought behind it.
 
-I suppose some things are nice even when they're left unsaid. Not everything needs to be announced, explained, or given a particular name.
+I suppose there's something quite nice about appreciating something without necessarily needing it to know, acknowledge, or return that appreciation.
 
-Sometimes, you can simply appreciate something quietly. A little detail, a passing moment, a familiar conversation, or someone who makes an ordinary day feel a little different.
+Not everything needs to be announced or explained. Sometimes you can simply enjoy someone's presence, appreciate the little things about them, and be happy that you got to know them.
 
-And perhaps that's enough.
+I think there's a certain sincerity in that kind of appreciation.
 
-Anyway, I shall leave that thought here before this archive becomes unnecessarily philosophical.
+And perhaps that's all I'll say about it.
 
-Some mysteries are probably better left as mysteries. ♡`
+Some thoughts are quite nice when they're simply left as they are. ♡`
   },
 
   {
-    title: "Little Things That Stay",
+    title: "Thank You for the Little Things",
     text: `Thank you for being yourself, for the conversations, the laughs, and for sharing little parts of your world with me.
 
-I don't know if you realise it, but getting to know different people can sometimes remind you of things you didn't even realise you'd been missing.
+You might not realise it, but getting to know someone can sometimes bring back an appreciation for little things you didn't even realise you had been missing.
 
-Somewhere along the way, I've found myself enjoying little moments again, being curious about things, discovering new interests, and finding amusement in the most unexpected places.
+Somewhere along the way, I've found myself enjoying small moments again, being curious about things, discovering new interests, and finding amusement in the most unexpected places.
 
-I think that's one of the nicer things about meeting someone. Without necessarily trying, they can introduce you to different perspectives and make you see familiar things a little differently.
+I've enjoyed learning about the things you like, hearing your opinions, and seeing familiar subjects from a different perspective.
 
-I appreciate that.
+I think that's one of the nicest things about meeting someone. Without necessarily trying, they can introduce you to different ways of thinking and remind you that there's always something new to discover.
 
-And I hope you know that the little things you share, even the ones you probably don't think twice about, can leave a rather nice impression.`
+So, thank you for that.
+
+You may consider some of these things ordinary, but I don't think you always realise the impression you leave through the little things you share.
+
+I'm genuinely glad I got to know you. ♡`
   },
 
   {
-    title: "The Ongoing Investigation",
-    text: `Now, before we get too sentimental, there is one particularly important matter that this archive has yet to resolve.
+    title: "The Three-to-Four-Business-Days Phenomenon",
+    text: `Now, before this becomes excessively sentimental, I think it's important to acknowledge one of the more distinctive aspects of our conversations.
 
 The legendary three-to-four-business-days reply schedule.
 
-The investigation remains ongoing, and the Archivist has not ruled out further research.
+A truly remarkable communication arrangement. One that requires patience, understanding, and occasionally remembering what the original conversation was about.
 
-(Just kidding, I already understand the reasoning behind this schedule, so don't worry :))
+Just kidding. I understand your relationship with messaging apps by now, so no complaints here. :))
 
 Jokes aside, I genuinely hope there are plenty more conversations ahead.
 
-More interesting discoveries, ridiculous discussions, random recommendations, unexpected jokes, and perhaps a few more mysteries that neither of us sees coming.
+More interesting discussions, ridiculous jokes, random recommendations, shared interests, unexpected tangents, and all the little things that make talking enjoyable.
 
-I don't think every connection needs a particular name or a grand explanation. Sometimes it's simply nice to have someone you can exchange random thoughts with, share a laugh with, and learn something new from every now and then.
+I don't think every connection needs a particular name or a grand explanation. Sometimes it's simply nice to have someone whose thoughts you enjoy hearing and whose company you appreciate.
 
-And I'd quite like that to continue.`
+And I'd quite like to keep having that.
+
+Even if I occasionally have to wait three to four business days. ♡`
   },
 
   {
-    title: "Until the Next Chapter",
-    text: `As for what comes next, I suppose we'll leave that to time.
+    title: "Until We Talk Again",
+    text: `As for what comes next, I suppose we'll just let things happen naturally.
 
-After all, not every interesting story needs to have its next chapter written in advance.
+I don't know what this next year has planned for you, but I hope it brings you wonderful opportunities, new experiences, genuine happiness, and plenty of reasons to be proud of yourself.
 
-I don't know what this next year has planned for you, but I hope it brings you wonderful opportunities, new experiences, genuine happiness, and people who appreciate all the little things that make you who you are.
+I hope you keep finding things that excite your curiosity, keep exploring your interests, keep making those jokes, and keep being the person you are.
 
 I'm glad our paths crossed, and I'm genuinely glad I've gotten to know you.
 
-I hope you enjoyed this little birthday surprise as much as I enjoyed putting it together. The references, the effort, the details, and all the questionable amounts of time spent on this were intentional.
+I hope you enjoyed this little birthday surprise. I put thought into it because I wanted to make something that felt a little more personal than an ordinary birthday wish. Every detail was intentional, and I hope that comes through.
 
-Until our next conversation (whenever that may be),
+Thank you for the conversations, the laughs, and for unknowingly making certain ordinary days a little nicer.
 
-With warmth, appreciation, and a little something the Archivist will leave unexplained (hehe),
+I look forward to hearing from you again, whenever that may be.
 
-The Archivist ♡
+Until then, take care of yourself, and have a wonderful year ahead.
+
+With warmth, affection, and a little more appreciation than I'll probably admit out loud,
+
+Someone who is rather glad to know you ♡
 
 (Also, I'm not a nerd nor a kid.)`
   }
 ];
 
 // ========================================
-// TREE AND LETTER POSITIONS
+// LETTER POSITIONS
 // ========================================
 
 const letterPositions = [
-  { x: -175, y: -390, angle: -0.12 },
-  { x: -65,  y: -470, angle:  0.10 },
-  { x: 75,   y: -465, angle: -0.10 },
-  { x: 185,  y: -390, angle:  0.13 },
-  { x: -215, y: -290, angle:  0.12 },
-  { x: -75,  y: -315, angle: -0.12 },
-  { x: 95,   y: -300, angle:  0.10 },
-  { x: 220,  y: -275, angle: -0.13 }
+  { x: -260, y: -390, angle: -0.10 },
+  { x: -145, y: -490, angle:  0.08 },
+  { x: -15,  y: -530, angle: -0.06 },
+  { x: 125,  y: -500, angle:  0.10 },
+  { x: 255,  y: -395, angle:  0.12 },
+  { x: -250, y: -265, angle:  0.08 },
+  { x: -75,  y: -340, angle: -0.10 },
+  { x: 175,  y: -300, angle:  0.09 }
 ];
+
+// ========================================
+// SETUP
+// ========================================
 
 function setup() {
   let canvas = createCanvas(windowWidth, windowHeight);
@@ -168,21 +193,30 @@ function setup() {
   calculateTree();
   createLetters();
   createFoliage();
+  createGardenFlowers();
+
+  textFont("Georgia");
 }
 
 function calculateTree() {
-  treeX = width * 0.73;
-  treeY = height * 0.98;
+  treeX = width * 0.55;
+  treeY = height * 1.02;
 
   treeScale = constrain(
-    min(height / 850, width / 1050),
-    0.48,
-    1
+    min(height / 720, width / 900),
+    0.75,
+    1.55
   );
 
   if (width < 600) {
-    treeX = width * 0.62;
-    treeScale = constrain(height / 1050, 0.48, 0.70);
+    treeX = width * 0.52;
+    treeY = height * 1.01;
+
+    treeScale = constrain(
+      min(height / 850, width / 480),
+      0.58,
+      0.95
+    );
   }
 }
 
@@ -196,7 +230,7 @@ function createLetters() {
 }
 
 // ========================================
-// STATIC FOLIAGE GENERATION
+// STATIC FOLIAGE
 // ========================================
 
 function createFoliage() {
@@ -204,16 +238,37 @@ function createFoliage() {
 
   randomSeed(42);
 
-  for (let i = 0; i < 1000; i++) {
+  for (let i = 0; i < 1500; i++) {
     let angle = random(TWO_PI);
     let radius = sqrt(random(1));
 
     foliage.push({
-      x: cos(angle) * 230 * radius,
-      y: sin(angle) * 165 * radius - 385,
-      size: random(5, 13),
+      x: cos(angle) * 285 * radius,
+      y: sin(angle) * 195 * radius - 405,
+      size: random(6, 15),
       shade: random(1),
       angle: random(-1, 1)
+    });
+  }
+}
+
+// ========================================
+// STATIC FLOWERS
+// ========================================
+
+function createGardenFlowers() {
+  gardenFlowers = [];
+
+  randomSeed(87);
+
+  for (let i = 0; i < 230; i++) {
+    gardenFlowers.push({
+      x: random(width),
+      y: random(height * 0.72, height * 0.99),
+      size: random(5, 13),
+      petals: floor(random(5, 8)),
+      shade: floor(random(6)),
+      stem: random(12, 23)
     });
   }
 }
@@ -225,8 +280,14 @@ function createFoliage() {
 function draw() {
   drawBackground();
   drawLandscape();
+
+  drawGardenTrees();
+  drawFlowerBushes();
+
   drawTree();
   drawLetters();
+
+  drawFlowerGarden();
 
   if (openedLetter !== -1) {
     drawLetterWindow();
@@ -240,10 +301,10 @@ function draw() {
 // ========================================
 
 function drawBackground() {
-  for (let y = 0; y < height; y++) {
+  for (let y = 0; y < height; y += 2) {
     let c = lerpColor(
-      color(111, 177, 203),
-      color(218, 225, 209),
+      color(123, 183, 205),
+      color(225, 229, 207),
       y / height
     );
 
@@ -253,17 +314,17 @@ function drawBackground() {
 
   noStroke();
 
-  // Soft sunlight
+  // Sunlight
   for (let i = 10; i > 0; i--) {
     fill(255, 238, 190, 5);
-    circle(width * 0.17, height * 0.22, i * 42);
+    circle(width * 0.16, height * 0.19, i * 42);
   }
 
   fill(255, 244, 207);
-  circle(width * 0.17, height * 0.22, 43);
+  circle(width * 0.16, height * 0.19, 45);
 
-  drawCloud(width * 0.40, height * 0.20, 0.85);
-  drawCloud(width * 0.80, height * 0.28, 1.1);
+  drawCloud(width * 0.38, height * 0.19, 0.85);
+  drawCloud(width * 0.78, height * 0.27, 1.1);
   drawCloud(width * 0.10, height * 0.40, 0.7);
 }
 
@@ -291,7 +352,7 @@ function drawCloud(x, y, s) {
 function drawLandscape() {
   noStroke();
 
-  fill(112, 157, 169);
+  fill(111, 155, 165);
 
   beginShape();
   vertex(0, height * 0.46);
@@ -304,7 +365,7 @@ function drawLandscape() {
   vertex(0, height);
   endShape(CLOSE);
 
-  fill(125, 169, 115);
+  fill(123, 168, 111);
 
   beginShape();
   vertex(0, height * 0.62);
@@ -316,24 +377,24 @@ function drawLandscape() {
   vertex(0, height);
   endShape(CLOSE);
 
-  fill(143, 177, 108);
+  fill(135, 173, 108);
   rect(0, height * 0.72, width, height * 0.28);
 
-  // Static grass
+  // Distant garden grass
   randomSeed(12);
 
-  for (let i = 0; i < 250; i++) {
+  for (let i = 0; i < 350; i++) {
     let x = random(width);
-    let y = random(height * 0.76, height);
+    let y = random(height * 0.75, height);
 
-    stroke(231, 229, 186, 110);
+    stroke(231, 229, 186, 120);
     strokeWeight(random(1, 2));
 
     line(
       x,
       y,
       x + random(-2, 2),
-      y - random(4, 12)
+      y - random(4, 13)
     );
   }
 
@@ -341,7 +402,103 @@ function drawLandscape() {
 }
 
 // ========================================
-// TREE
+// BACKGROUND TREES
+// ========================================
+
+function drawGardenTrees() {
+  drawSmallTree(width * 0.10, height * 0.78, 0.85);
+  drawSmallTree(width * 0.29, height * 0.74, 0.62);
+  drawSmallTree(width * 0.83, height * 0.76, 0.76);
+  drawSmallTree(width * 0.97, height * 0.81, 0.58);
+}
+
+function drawSmallTree(x, y, s) {
+  push();
+
+  translate(x, y);
+  scale(s);
+
+  // Trunk
+  noStroke();
+  fill(91, 59, 40);
+
+  beginShape();
+  vertex(-14, 0);
+  bezierVertex(-10, -55, -19, -115, -4, -180);
+  bezierVertex(7, -125, 12, -65, 15, 0);
+  endShape(CLOSE);
+
+  // Branches
+  stroke(91, 58, 39);
+  strokeWeight(10);
+
+  line(0, -90, -48, -145);
+  line(3, -110, 52, -155);
+  line(0, -135, -8, -185);
+
+  noStroke();
+
+  // Canopy
+  fill(47, 91, 55);
+  ellipse(0, -190, 145, 120);
+  ellipse(-48, -157, 100, 90);
+  ellipse(48, -160, 105, 95);
+  ellipse(-25, -230, 100, 85);
+  ellipse(32, -225, 95, 88);
+
+  fill(76, 125, 69);
+  ellipse(-22, -185, 75, 68);
+  ellipse(35, -175, 76, 70);
+  ellipse(0, -230, 75, 60);
+
+  fill(144, 172, 101, 130);
+  ellipse(-35, -205, 23, 13);
+  ellipse(27, -230, 20, 12);
+  ellipse(48, -172, 18, 12);
+
+  pop();
+}
+
+// ========================================
+// FLOWERING BUSHES
+// ========================================
+
+function drawFlowerBushes() {
+  let bushes = [
+    [width * 0.05, height * 0.84, 1],
+    [width * 0.25, height * 0.88, 0.8],
+    [width * 0.83, height * 0.86, 1],
+    [width * 0.97, height * 0.88, 0.85]
+  ];
+
+  for (let b of bushes) {
+    push();
+
+    translate(b[0], b[1]);
+    scale(b[2]);
+
+    noStroke();
+
+    fill(51, 105, 58);
+    ellipse(0, 0, 110, 65);
+    ellipse(-35, -14, 65, 65);
+    ellipse(30, -18, 75, 65);
+
+    fill(255, 211, 218);
+    for (let i = 0; i < 8; i++) {
+      let a = TWO_PI * i / 8;
+      circle(cos(a) * 28, -20 + sin(a) * 20, 12);
+    }
+
+    fill(239, 185, 94);
+    circle(0, -20, 12);
+
+    pop();
+  }
+}
+
+// ========================================
+// MAIN TREE
 // ========================================
 
 function drawTree() {
@@ -365,22 +522,22 @@ function drawRoots() {
   fill(67, 49, 40);
 
   beginShape();
-  vertex(-30, 0);
-  bezierVertex(-70, -8, -110, 15, -145, 31);
-  bezierVertex(-100, 20, -55, 26, -20, 12);
+  vertex(-30, 20);
+  bezierVertex(-70, 0, -110, 15, -155, 34);
+  bezierVertex(-100, 25, -55, 30, -20, 15);
   endShape(CLOSE);
 
   beginShape();
-  vertex(25, 0);
-  bezierVertex(75, -5, 110, 15, 150, 32);
-  bezierVertex(95, 17, 55, 27, 20, 12);
+  vertex(25, 15);
+  bezierVertex(75, -5, 110, 15, 160, 34);
+  bezierVertex(95, 20, 55, 30, 20, 15);
   endShape(CLOSE);
 
   fill(92, 61, 43);
 
   beginShape();
-  vertex(-15, 4);
-  bezierVertex(-45, 15, -60, 29, -80, 33);
+  vertex(-15, 8);
+  bezierVertex(-45, 15, -60, 29, -85, 38);
   bezierVertex(-45, 30, -20, 18, -10, 10);
   endShape(CLOSE);
 }
@@ -388,40 +545,39 @@ function drawRoots() {
 function drawTrunk() {
   noStroke();
 
-  // Main trunk silhouette
   fill(76, 51, 40);
 
   beginShape();
-  vertex(-34, 20);
+  vertex(-42, 25);
 
-  bezierVertex(-52, -80, -72, -210, -55, -330);
-  bezierVertex(-50, -415, -18, -475, 5, -525);
+  bezierVertex(-65, -80, -80, -220, -60, -350);
+  bezierVertex(-55, -440, -18, -505, 5, -555);
 
-  bezierVertex(0, -440, 28, -365, 25, -270);
-  bezierVertex(20, -175, 43, -70, 43, 20);
+  bezierVertex(0, -460, 35, -370, 30, -270);
+  bezierVertex(20, -175, 48, -70, 45, 25);
 
   endShape(CLOSE);
 
-  // Natural lighter side
+  // Lighter side
   fill(115, 75, 49);
 
   beginShape();
-  vertex(-25, 5);
+  vertex(-30, 5);
 
-  bezierVertex(-37, -105, -45, -235, -28, -350);
-  bezierVertex(-18, -420, -5, -470, 5, -525);
+  bezierVertex(-42, -105, -50, -245, -30, -365);
+  bezierVertex(-18, -440, -5, -500, 5, -555);
 
-  bezierVertex(2, -410, 8, -220, 23, 5);
+  bezierVertex(2, -410, 12, -220, 25, 5);
 
   endShape(CLOSE);
 
-  // Darker trunk centre
+  // Dark centre
   fill(86, 57, 43);
 
   beginShape();
   vertex(-5, -20);
-  bezierVertex(-10, -140, -22, -250, -8, -370);
-  bezierVertex(-4, -430, 0, -480, 5, -525);
+  bezierVertex(-10, -140, -22, -250, -8, -390);
+  bezierVertex(-4, -460, 0, -510, 5, -555);
   bezierVertex(8, -390, 18, -180, 25, -20);
   endShape(CLOSE);
 }
@@ -429,31 +585,28 @@ function drawTrunk() {
 function drawBranches() {
   noFill();
 
-  // Main branches
   stroke(75, 48, 38);
-  strokeWeight(25);
+  strokeWeight(29);
 
-  bezier(-12, -260, -90, -330, -145, -350, -220, -405);
-  bezier(12, -300, 100, -350, 160, -365, 225, -415);
-  bezier(-25, -370, -70, -425, -90, -475, -110, -515);
-  bezier(10, -410, 60, -470, 90, -495, 125, -535);
+  bezier(-12, -260, -100, -330, -175, -350, -270, -420);
+  bezier(12, -300, 110, -350, 175, -370, 275, -425);
+  bezier(-25, -390, -80, -445, -100, -495, -125, -545);
+  bezier(10, -430, 70, -485, 100, -510, 145, -555);
 
-  // Smaller branches
-  strokeWeight(12);
+  strokeWeight(14);
 
-  bezier(-120, -350, -155, -395, -185, -430, -205, -465);
-  bezier(150, -365, 185, -405, 205, -435, 235, -465);
-  bezier(-60, -425, -45, -465, -42, -500, -40, -540);
-  bezier(65, -465, 80, -490, 100, -510, 115, -540);
+  bezier(-140, -365, -180, -410, -220, -445, -240, -485);
+  bezier(160, -380, 205, -420, 240, -455, 265, -490);
+  bezier(-65, -440, -45, -490, -42, -520, -40, -560);
+  bezier(75, -480, 95, -515, 115, -535, 130, -565);
 
-  // Branch highlights
   stroke(125, 82, 53, 190);
   strokeWeight(5);
 
-  bezier(-12, -260, -90, -330, -145, -350, -220, -405);
-  bezier(12, -300, 100, -350, 160, -365, 225, -415);
-  bezier(-25, -370, -70, -425, -90, -475, -110, -515);
-  bezier(10, -410, 60, -470, 90, -495, 125, -535);
+  bezier(-12, -260, -100, -330, -175, -350, -270, -420);
+  bezier(12, -300, 110, -350, 175, -370, 275, -425);
+  bezier(-25, -390, -80, -445, -100, -495, -125, -545);
+  bezier(10, -430, 70, -485, 100, -510, 145, -555);
 
   noStroke();
 }
@@ -464,38 +617,38 @@ function drawBarkDetails() {
   stroke(53, 39, 33, 170);
   strokeWeight(2);
 
-  bezier(-29, -15, -24, -110, -48, -205, -37, -300);
-  bezier(6, -20, 14, -130, -2, -240, 13, -355);
-  bezier(30, -25, 20, -110, 39, -175, 25, -260);
+  bezier(-35, -15, -25, -120, -48, -220, -37, -330);
+  bezier(6, -20, 14, -140, -2, -260, 13, -380);
+  bezier(30, -25, 20, -110, 39, -190, 25, -290);
 
   stroke(158, 110, 70, 110);
   strokeWeight(2);
 
-  bezier(-40, -65, -46, -150, -32, -225, -43, -320);
-  bezier(-10, -90, -2, -170, -14, -230, -4, -330);
+  bezier(-45, -65, -46, -160, -32, -250, -43, -350);
+  bezier(-10, -90, -2, -170, -14, -270, -4, -360);
 
   noStroke();
 }
 
 // ========================================
-// CANOPY AND LEAVES
+// TREE CANOPY
 // ========================================
 
 function drawCanopy() {
   noStroke();
 
   let clusters = [
-    [-185, -380, 115],
-    [-140, -445, 140],
-    [-55, -475, 155],
-    [45, -475, 160],
-    [140, -445, 140],
-    [195, -380, 115],
-    [-220, -315, 100],
-    [-115, -345, 145],
-    [0, -370, 160],
-    [135, -345, 145],
-    [220, -315, 100]
+    [-225, -390, 135],
+    [-170, -475, 155],
+    [-75, -510, 170],
+    [45, -510, 175],
+    [165, -470, 155],
+    [225, -390, 135],
+    [-255, -315, 115],
+    [-135, -360, 155],
+    [0, -390, 175],
+    [145, -355, 155],
+    [255, -315, 115]
   ];
 
   for (let c of clusters) {
@@ -503,7 +656,6 @@ function drawCanopy() {
     ellipse(c[0], c[1], c[2], c[2] * 0.83);
   }
 
-  // Individually placed leaves
   for (let leaf of foliage) {
     push();
 
@@ -538,7 +690,7 @@ function drawCanopy() {
 }
 
 // ========================================
-// EIGHT LETTERS
+// EIGHT LARGE LETTERS
 // ========================================
 
 function drawLetters() {
@@ -561,41 +713,104 @@ function drawLetterLeaf(x, y, angle, index) {
 
   // Shadow
   noStroke();
-  fill(25, 35, 25, 80);
-  ellipse(3, 6, 59, 46);
+  fill(25, 35, 25, 90);
+  ellipse(4, 8, 88, 75);
 
-  // Parchment
-  fill(255, 246, 224);
-  stroke(179, 137, 108);
-  strokeWeight(1.5);
+  // Paper
+  fill(255, 247, 226);
+  stroke(165, 119, 91);
+  strokeWeight(2);
 
   rectMode(CENTER);
-  rect(0, 0, 48, 39, 3);
+  rect(0, 0, 78, 66, 7);
 
   // Folded corner
   noStroke();
-  fill(225, 192, 159);
+  fill(224, 188, 151);
 
-  triangle(10, -19, 24, -19, 24, -5);
+  triangle(18, -33, 39, -33, 39, -12);
 
-  stroke(177, 133, 102);
-  strokeWeight(0.8);
-  line(10, -19, 10, -5);
-  line(10, -5, 24, -5);
+  stroke(165, 119, 91);
+  strokeWeight(1.2);
+  line(18, -33, 18, -12);
+  line(18, -12, 39, -12);
 
   // Heart
   noStroke();
-  fill(171, 87, 105);
-  textAlign(CENTER, CENTER);
-  textSize(15);
-  text("♥", -3, -2);
+  fill(174, 75, 99);
 
-  // Letter number
-  fill(102, 70, 60);
-  textSize(8);
-  text(index + 1, 0, 14);
+  textAlign(CENTER, CENTER);
+  textSize(23);
+  text("♥", -4, -7);
+
+  // Number
+  fill(75, 48, 43);
+  textSize(17);
+  textStyle(BOLD);
+  text(index + 1, 0, 20);
+
+  textStyle(NORMAL);
 
   pop();
+}
+
+// ========================================
+// FLOWER GARDEN
+// ========================================
+
+function drawFlowerGarden() {
+  let flowerColors = [
+    [255, 215, 220],
+    [255, 239, 174],
+    [220, 190, 231],
+    [255, 255, 239],
+    [238, 156, 174],
+    [245, 177, 115]
+  ];
+
+  noStroke();
+
+  for (let flower of gardenFlowers) {
+    push();
+
+    translate(flower.x, flower.y);
+
+    // Stem
+    stroke(63, 112, 64, 180);
+    strokeWeight(1.5);
+
+    line(
+      0,
+      5,
+      0,
+      flower.stem
+    );
+
+    noStroke();
+
+    let c = flowerColors[flower.shade];
+
+    fill(c[0], c[1], c[2]);
+
+    for (let j = 0; j < flower.petals; j++) {
+      let angle = TWO_PI * j / flower.petals;
+
+      let px = cos(angle) * flower.size * 0.65;
+      let py = sin(angle) * flower.size * 0.65;
+
+      ellipse(
+        px,
+        py,
+        flower.size * 0.8,
+        flower.size * 0.8
+      );
+    }
+
+    fill(231, 177, 78);
+    circle(0, 0, flower.size * 0.55);
+
+    pop();
+  }
 }
 
 // ========================================
@@ -613,7 +828,6 @@ function createConfetti() {
     [255, 255, 255]
   ];
 
-  // Each letter opening produces a new burst.
   for (let i = 0; i < 180; i++) {
     let originX = random(width * 0.2, width * 0.8);
     let originY = random(height * 0.25, height * 0.65);
@@ -705,7 +919,7 @@ function getLetterBox() {
 function drawLetterWindow() {
   // Dark overlay
   noStroke();
-  fill(27, 35, 43, 175);
+  fill(27, 35, 43, 185);
   rect(0, 0, width, height);
 
   let box = getLetterBox();
@@ -732,7 +946,7 @@ function drawLetterWindow() {
 
   noStroke();
 
-  // Heart decoration
+  // Heart
   fill(169, 89, 108);
   textAlign(CENTER, CENTER);
   textSize(24);
@@ -748,7 +962,7 @@ function drawLetterWindow() {
     box.y + 72
   );
 
-  // Number
+  // Letter number
   fill(167, 120, 105);
   textSize(11);
 
@@ -832,7 +1046,6 @@ function wrapMessage(message, maxWidth) {
   let lines = [];
 
   let fontSize = width < 500 ? 12 : 14;
-
   textSize(fontSize);
 
   for (let paragraph of paragraphs) {
@@ -873,6 +1086,7 @@ function wrapMessage(message, maxWidth) {
 // ========================================
 
 function mousePressed() {
+  // Close letter if clicking outside
   if (openedLetter !== -1) {
     let box = getLetterBox();
 
@@ -890,6 +1104,7 @@ function mousePressed() {
     return;
   }
 
+  // Open selected letter
   for (let i = 0; i < letters.length; i++) {
     let l = letters[i];
 
@@ -898,7 +1113,7 @@ function mousePressed() {
 
     if (
       dist(mouseX, mouseY, x, y) <
-      34 * treeScale + 9
+      55 * treeScale + 10
     ) {
       openedLetter = i;
       letterScroll = 0;
@@ -935,7 +1150,12 @@ function mouseWheel(event) {
   );
 
   letterScroll += event.delta;
-  letterScroll = constrain(letterScroll, 0, maxScroll);
+
+  letterScroll = constrain(
+    letterScroll,
+    0,
+    maxScroll
+  );
 
   return false;
 }
@@ -949,6 +1169,7 @@ function windowResized() {
 
   calculateTree();
   createFoliage();
+  createGardenFlowers();
 
   letterScroll = 0;
 }
