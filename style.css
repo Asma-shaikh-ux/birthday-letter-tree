@@ -5,20 +5,24 @@
   box-sizing: border-box;
 }
 
+html,
 body {
-  min-height: 100vh;
+  width: 100%;
+  height: 100%;
   overflow: hidden;
-  font-family: Georgia, serif;
-  background: #b9e7f4;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  background: #b9d9df;
 }
 
 main {
   position: relative;
   width: 100%;
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
 }
 
 #scene {
@@ -26,6 +30,7 @@ main {
   inset: 0;
   width: 100%;
   height: 100%;
+  z-index: 0;
 }
 
 #scene canvas {
@@ -34,19 +39,21 @@ main {
 
 .intro {
   position: absolute;
-  top: 7%;
+  z-index: 2;
+  top: 5%;
   left: 50%;
   transform: translateX(-50%);
-  width: 90%;
+  width: 92%;
   text-align: center;
-  color: #fffaf5;
-  text-shadow: 0 2px 12px rgba(45, 55, 95, 0.45);
+  color: #fffaf0;
+  text-shadow: 0 2px 12px rgba(40, 48, 55, 0.55);
   pointer-events: none;
 }
 
 .intro h1 {
-  font-size: clamp(25px, 4vw, 48px);
+  font-size: clamp(25px, 4vw, 47px);
   font-weight: normal;
+  letter-spacing: 1px;
   margin-bottom: 12px;
 }
 
@@ -55,7 +62,26 @@ main {
 }
 
 .intro .hint {
-  margin-top: 15px;
-  font-size: 14px;
-  letter-spacing: 1px;
+  margin-top: 14px;
+  font-size: clamp(11px, 1.4vw, 14px);
+  letter-spacing: 1.5px;
 }
+
+.footer {
+  position: absolute;
+  z-index: 2;
+  bottom: 15px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.85);
+  text-shadow: 0 1px 5px rgba(30, 40, 30, 0.5);
+  pointer-events: none;
+}
+
+canvas {
+  display: block;
+}
+
