@@ -26,7 +26,7 @@ I hope this year brings you happiness, good health, exciting opportunities, unex
 
 May there be more good days than difficult ones, more moments worth remembering than forgetting, and people around you who appreciate you for exactly who you are.
 
-You deserve a lovely year ahead. And I genuinely hope it turns out to be one. ♡`
+You deserve a lovely year ahead. And I genuinely hope it turns out to be one. ♡ (naya saal to aagya waise bhi)`
   },
 
   {
@@ -117,7 +117,7 @@ So, thank you for that.
 
 You may consider some of these things ordinary, but I don't think you always realise the impression you leave through the little things you share.
 
-I'm genuinely glad I got to know you. ♡`
+♡`
   },
 
   {
@@ -149,9 +149,9 @@ I don't know what this next year has planned for you, but I hope it brings you w
 
 I hope you keep finding things that excite your curiosity, keep exploring your interests, keep making those jokes, and keep being the person you are.
 
-I'm glad our paths crossed, and I'm genuinely glad I've gotten to know you.
+I'm glad our paths crossed, and I'm genuinely glad I've gotten to know you, even if i go back to the past knowing everything i know about you now, i'd still choose to know you all over again.
 
-I hope you enjoyed this little birthday surprise. I put thought into it because I wanted to make something that felt a little more personal than an ordinary birthday wish. Every detail was intentional, and I hope that comes through.
+I hope you enjoyed this little late birthday surprise. I put thought into it because I wanted to make something that felt a little more personal than an ordinary birthday wish. Every detail was intentional, and I hope that comes through.
 
 Thank you for the conversations, the laughs, and for unknowingly making certain ordinary days a little nicer.
 
@@ -163,7 +163,7 @@ With warmth, affection, and a little more appreciation than I'll probably admit 
 
 Someone who is rather glad to know you ♡
 
-(Also, I'm not a nerd nor a kid.)`
+(Also, I'm not a nerd nor a kid. Alsoooo lmk if i said anything wrong or smth that wasnt meant to be said.)`
   }
 ];
 
