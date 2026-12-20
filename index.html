@@ -4,28 +4,106 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <title>A Little Late, A Lot of Love</title>
 
   <link rel="stylesheet" href="style.css">
-
   <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
   <script src="sketch.js"></script>
 </head>
 
 <body>
-  <main>
+
+  <!-- BIRTHDAY COVER PAGE -->
+  <section id="coverPage">
+
+    <div class="floating-decoration decoration-one">♡</div>
+    <div class="floating-decoration decoration-two">✿</div>
+    <div class="floating-decoration decoration-three">✧</div>
+    <div class="floating-decoration decoration-four">♡</div>
+
+    <div class="birthday-card">
+
+      <div class="card-top">
+        <span> A LITTLE SOMETHING FOR YOU </span>
+      </div>
+
+      <div class="card-flower">❀</div>
+
+      <p class="card-intro">To someone worth celebrating,</p>
+
+      <h1>Happy Birthday, Ali!</h1>
+
+      <div class="card-divider">
+        <span>♡</span>
+      </div>
+
+      <p class="birthday-message">
+        I know this wish is arriving a little late,
+        but some things are worth taking the time to make.
+      </p>
+
+      <p class="birthday-message">
+        I hope this new year of your life brings you
+        happiness, good health, exciting opportunities,
+        unexpected adventures, and countless reasons to smile.
+      </p>
+
+      <p class="birthday-message">
+        May you always find things that make you curious,
+        people who make you laugh, and moments that remind
+        you how lovely life can be.
+      </p>
+
+      <p class="birthday-message final-wish">
+        Keep being wonderfully, unapologetically you.
+        The world is a little more interesting that way.
+      </p>
+
+      <div class="card-signature">
+        With warmth and lots of good wishes ♡
+      </div>
+
+      <button id="openSurprise" onclick="openGarden()">
+        Open Your Birthday Surprise
+        <span>♡</span>
+      </button>
+
+      <p class="card-footer">A little late, a lot of love.</p>
+
+    </div>
+
+    <div class="cover-bottom">MADE WITH A LITTLE EXTRA THOUGHT ♡</div>
+
+  </section>
+
+
+  <!-- EXISTING TREE AND GARDEN PAGE -->
+  <section id="treeScreen">
+
     <div id="scene"></div>
 
     <div class="intro">
       <h1>A Little Late, A Lot of Love</h1>
       <p>Some wishes are worth waiting for...</p>
-      <p class="hint">Eight little letters, one birthday surprise ♡</p>
+      <p class="hint">Find the little letters on the tree ♡</p>
     </div>
 
-    <div class="footer">
-      Made with a little thought and a lot of patience ♡
-    </div>
-  </main>
+  </section>
+
+
+  <script>
+    function openGarden() {
+      const cover = document.getElementById("coverPage");
+      const garden = document.getElementById("treeScreen");
+
+      cover.classList.add("cover-exit");
+
+      setTimeout(() => {
+        cover.style.display = "none";
+        garden.classList.add("garden-visible");
+      }, 700);
+    }
+  </script>
+
 </body>
 </html>
