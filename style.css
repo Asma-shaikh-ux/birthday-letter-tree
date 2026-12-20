@@ -1,4 +1,5 @@
 
+
 * {
   margin: 0;
   padding: 0;
@@ -10,19 +11,245 @@ body {
   width: 100%;
   height: 100%;
   overflow: hidden;
+  font-family: Georgia, "Times New Roman", serif;
 }
 
-body {
-  font-family: Georgia, 'Times New Roman', serif;
-  background: #b9d9df;
+
+/* =========================
+   BIRTHDAY COVER PAGE
+========================= */
+
+#coverPage {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 25px;
+  overflow-y: auto;
+
+  background:
+    radial-gradient(circle at 15% 15%, #fff6e9 0%, transparent 35%),
+    radial-gradient(circle at 85% 85%, #f8dce6 0%, transparent 40%),
+    linear-gradient(135deg, #f9e8e4, #f7dfe5, #fceee4);
+
+  transition: opacity 0.7s ease, transform 0.7s ease;
 }
 
-main {
+#coverPage.cover-exit {
+  opacity: 0;
+  transform: scale(1.06);
+  pointer-events: none;
+}
+
+
+/* CARD */
+
+.birthday-card {
   position: relative;
   width: 100%;
-  height: 100vh;
-  height: 100dvh;
+  max-width: 620px;
+
+  padding: 48px 55px 35px;
+
+  text-align: center;
+
+  background: #fffdf8;
+  border: 1px solid rgba(169, 111, 119, 0.25);
+  border-radius: 5px;
+
+  box-shadow:
+    0 20px 65px rgba(110, 65, 75, 0.16),
+    0 3px 10px rgba(110, 65, 75, 0.08);
+
+  animation: cardAppear 1s ease both;
+}
+
+.birthday-card::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+
+  border: 1px solid #e8c7c9;
+  pointer-events: none;
+}
+
+.card-top {
+  color: #a8787e;
+  font-size: 10px;
+  letter-spacing: 4px;
+  margin-bottom: 22px;
+}
+
+.card-flower {
+  color: #c77f91;
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.card-intro {
+  color: #98767a;
+  font-size: 16px;
+  font-style: italic;
+  margin-bottom: 13px;
+}
+
+.birthday-card h1 {
+  color: #925b69;
+  font-size: clamp(32px, 6vw, 47px);
+  font-weight: normal;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.card-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  margin: 20px auto 25px;
+  color: #c47e8e;
+  font-size: 19px;
+}
+
+.card-divider::before,
+.card-divider::after {
+  content: "";
+  width: 75px;
+  height: 1px;
+  background: #e5c5c7;
+}
+
+.birthday-message {
+  max-width: 455px;
+  margin: 0 auto 16px;
+
+  color: #66575a;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.final-wish {
+  color: #9b6571;
+  font-style: italic;
+  margin-top: 21px;
+}
+
+.card-signature {
+  color: #a66e7b;
+  font-size: 14px;
+  font-style: italic;
+  margin-top: 27px;
+  margin-bottom: 25px;
+}
+
+
+/* OPEN BUTTON */
+
+#openSurprise {
+  position: relative;
+  z-index: 2;
+
+  padding: 15px 28px;
+
+  border: none;
+  border-radius: 30px;
+
+  background: #a96f7c;
+  color: white;
+
+  font-family: Georgia, serif;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+
+  cursor: pointer;
+
+  box-shadow: 0 5px 15px rgba(169, 111, 124, 0.25);
+
+  transition: all 0.3s ease;
+}
+
+#openSurprise span {
+  margin-left: 8px;
+}
+
+#openSurprise:hover {
+  background: #895765;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(169, 111, 124, 0.3);
+}
+
+.card-footer {
+  margin-top: 22px;
+  color: #b18a8e;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+
+/* DECORATIONS */
+
+.floating-decoration {
+  position: absolute;
+  color: rgba(172, 109, 128, 0.45);
+  pointer-events: none;
+  animation: gentleFloat 5s ease-in-out infinite;
+}
+
+.decoration-one {
+  top: 12%;
+  left: 13%;
+  font-size: 35px;
+}
+
+.decoration-two {
+  top: 20%;
+  right: 14%;
+  font-size: 42px;
+  animation-delay: 1s;
+}
+
+.decoration-three {
+  bottom: 17%;
+  left: 18%;
+  font-size: 30px;
+  animation-delay: 2s;
+}
+
+.decoration-four {
+  bottom: 12%;
+  right: 16%;
+  font-size: 38px;
+  animation-delay: 0.5s;
+}
+
+.cover-bottom {
+  position: absolute;
+  bottom: 15px;
+  color: #a77c83;
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+
+/* =========================
+   TREE SCREEN
+========================= */
+
+#treeScreen {
+  display: none;
+  position: fixed;
+  inset: 0;
   overflow: hidden;
+  background: #b9dce8;
+}
+
+#treeScreen.garden-visible {
+  display: block;
+  animation: gardenAppear 1s ease both;
 }
 
 #scene {
@@ -30,58 +257,145 @@ main {
   inset: 0;
   width: 100%;
   height: 100%;
-  z-index: 0;
 }
 
 #scene canvas {
   display: block;
 }
 
+
+/* INTRO TEXT */
+
 .intro {
   position: absolute;
-  z-index: 2;
-  top: 5%;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 92%;
+  z-index: 10;
+  top: 22px;
+  left: 0;
+  width: 100%;
+
   text-align: center;
-  color: #fffaf0;
-  text-shadow: 0 2px 12px rgba(40, 48, 55, 0.55);
+  color: white;
+
   pointer-events: none;
+  text-shadow: 0 2px 7px rgba(0, 0, 0, 0.25);
 }
 
 .intro h1 {
-  font-size: clamp(25px, 4vw, 47px);
+  font-size: clamp(24px, 4vw, 38px);
   font-weight: normal;
-  letter-spacing: 1px;
-  margin-bottom: 12px;
+  margin-bottom: 7px;
 }
 
 .intro p {
-  font-size: clamp(13px, 1.8vw, 19px);
+  font-size: 14px;
+  margin-bottom: 5px;
 }
 
 .intro .hint {
-  margin-top: 14px;
-  font-size: clamp(11px, 1.4vw, 14px);
-  letter-spacing: 1.5px;
+  font-size: 12px;
+  font-style: italic;
 }
 
-.footer {
-  position: absolute;
-  z-index: 2;
-  bottom: 15px;
-  left: 0;
-  width: 100%;
-  text-align: center;
-  font-size: 11px;
-  letter-spacing: 1px;
-  color: rgba(255, 255, 255, 0.85);
-  text-shadow: 0 1px 5px rgba(30, 40, 30, 0.5);
-  pointer-events: none;
+
+/* ANIMATIONS */
+
+@keyframes cardAppear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-canvas {
-  display: block;
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(-5deg);
+  }
+
+  50% {
+    transform: translateY(-13px) rotate(7deg);
+  }
+}
+
+@keyframes gardenAppear {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  #coverPage {
+    padding: 15px;
+  }
+
+  .birthday-card {
+    padding: 38px 25px 28px;
+  }
+
+  .card-top {
+    font-size: 8px;
+    letter-spacing: 2.5px;
+  }
+
+  .card-flower {
+    font-size: 34px;
+  }
+
+  .birthday-message {
+    font-size: 13px;
+    line-height: 1.75;
+    margin-bottom: 13px;
+  }
+
+  .card-signature {
+    font-size: 12px;
+  }
+
+  #openSurprise {
+    font-size: 12px;
+    padding: 13px 21px;
+  }
+
+  .floating-decoration {
+    opacity: 0.55;
+  }
+
+  .intro {
+    top: 12px;
+  }
+}
+
+@media (max-height: 720px) {
+  #coverPage {
+    align-items: flex-start;
+  }
+
+  .birthday-card {
+    margin: auto;
+    padding-top: 30px;
+    padding-bottom: 25px;
+  }
+
+  .birthday-message {
+    line-height: 1.6;
+    margin-bottom: 10px;
+  }
+
+  .card-signature {
+    margin-top: 17px;
+    margin-bottom: 17px;
+  }
 }
 
