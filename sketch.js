@@ -84,21 +84,17 @@ Because, honestly, some conversations are just nice to have. And yours happen to
 
   {
     title: "A Little Something About the Moon",
-    text: `There's a particular line from one of my favourite dramas that I've always found rather beautiful:
+    text: `Thank you:
 
-"I like the moon, but the moon doesn't know."
+There's something rather nice about appreciating someone without feeling the need for them to know or acknowledge it.
 
-I've always liked the thought behind it.
+Sometimes, it's simply about appreciating the little things. Someone who listens to your worries, puts up with your endless bakwaas, hears you out even when you're not making much sense, and makes ordinary conversations feel a little less ordinary.
 
-I suppose there's something quite nice about appreciating something without necessarily needing it to know, acknowledge, or return that appreciation.
+I think there's something genuine about being grateful for someone's presence without expecting anything in return.
 
-Not everything needs to be announced or explained. Sometimes you can simply enjoy someone's presence, appreciate the little things about them, and be happy that you got to know them.
+And perhaps that's all there is to it.
 
-I think there's a certain sincerity in that kind of appreciation.
-
-And perhaps that's all I'll say about it.
-
-Some thoughts are quite nice when they're simply left as they are. ♡`
+Not every thought needs an explanation. Some are perfectly nice just the way they are. yThank ou for being that someone for me`
   },
 
   {
